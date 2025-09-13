@@ -1,0 +1,99 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(54, 47, 37);
+    max-width: 100vw;
+    min-height: 100vh;
+    max-width: 100vw;
+    display: flex;
+    /* align-items: center; */
+    justify-content: center;
+    padding-top: 20vh;
+}
+
+.card{
+    background-color: aqua;
+    max-height: 60vh;
+    max-width: 40vw ;
+    border-radius: 8px;
+    display: flex;
+    overflow: hidden;
+
+}
+.card img{
+    max-height: 60vh;
+    max-width: 20vw;
+    
+}
+
+.card .text{
+    background-color: #fff;
+    max-height: 60vh;
+    max-width: 20vw;
+    display: block;
+    align-items: center;
+    justify-content: center;
+}
+
+.card .text .category{
+    font-size: 12px;
+}
+
+.card .text p{
+    font-size: 16px;
+    font-weight: 100;
+    line-height: 25px;
+    margin-top: 15px;
+    margin-left: 10px;
+    margin-bottom: 18px;
+    padding-left: 10px;
+    filter: blur(0.6px);
+}
+
+
+ .card .text h2{
+    font-size: 1.5rem;
+    font-weight: bolder;
+    margin-left: 40px;
+    margin-top: 8px;
+ }
+
+ .card .text h3{
+    margin-left: 18px;
+    margin-top: 8px;
+ }
+
+ .card .text h3 b{
+    color: rgb(72, 143, 72);;
+    font-weight: bolder;
+    font-size: 20px;
+    padding-right: 18px;
+    
+ }
+
+ .card .text h3 del{
+    font-weight: 100;
+    font-size: 12px;
+    filter: blur(0.5px);
+ }
+ .text button img{
+    height: 18px;
+    width: 12px;
+    margin-right: 8px;
+ }
+ .text button{
+    background-color: rgb(72, 143, 72);
+    color: #fff;
+    height: 6vh;
+    width: 15vw;
+    margin-left: 18px;
+    margin-top: 18px;
+    border: none;
+    border-radius: 8px;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+ }
